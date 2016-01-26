@@ -15,9 +15,7 @@ it is composed of two parts:
 
 Here is some examples:
 
-![statistics](https://s3.amazonaws.com/questionnairedjango/survey/statistics.png)
-![List questionnaire](https://s3.amazonaws.com/questionnairedjango/survey/list_questionnai.png)
-![take_questionnaire](https://s3.amazonaws.com/questionnairedjango/survey/response.png)
+![examples](https://s3.amazonaws.com/questionnairedjango/survey/questionnaire.jpg)
 
 ## Features
 
