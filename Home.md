@@ -14,9 +14,11 @@ it is composed of two parts:
     - Share via facebook, linkedin and google.
 
 Here is some examples:
+
 ![statistics](https://s3.amazonaws.com/questionnairedjango/survey/statistics.png)
 ![List questionnaire](https://s3.amazonaws.com/questionnairedjango/survey/list_questionnai.png)
 ![take_questionnaire](https://s3.amazonaws.com/questionnairedjango/survey/response.png)
+
 ## Features
 
 * based on nested inline formset
@@ -40,9 +42,9 @@ Create a new env for the project and switch to it
 
 #!shell
 
-> mkvirtualenv django_questionnaire
+$> mkvirtualenv django_questionnaire
 
-> workon django_questionnaire
+$> workon django_questionnaire
 
 
 Clone the repo with `git clone https://github.com/.git.`
