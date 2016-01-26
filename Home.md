@@ -45,7 +45,7 @@ $> mkvirtualenv django_questionnaire
 $> workon django_questionnaire
 
 
-Clone the repo with `git clone https://github.com/hamdigdoura/django_survey_formset.git`
+Clone the repo with `git clone https://github.com/hamdigdoura/django-survey-formset.git`
 
 After, run `pip install -r requirements.txt` and `python setup.py install`
 
