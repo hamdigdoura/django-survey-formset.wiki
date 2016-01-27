@@ -1,6 +1,6 @@
-# Django questionnaire with InlineFormset
+# Django questionnaire with Nested Formset
 
-The application get with new aspect the most simple for questionnaire based on **InlineFormset**,
+The application get with new aspect the most simple for questionnaire based on **Nested Formset**,
 it is composed of two parts:
 
 - Backend part, it's related to **admin** that can:
@@ -15,11 +15,11 @@ it is composed of two parts:
 
 Here is some examples:
 
-![examples](https://s3.amazonaws.com/questionnairedjango/survey/questionnaire.jpg)
+![examples](https://s3.amazonaws.com/questionnairedjango/survey/questionnairrr.jpg)
 
 ## Features
 
-* based on nested inline formset
+* based on nested formset
 * participant has one attempt
 * Question can be ordered by **drag and drop**
 * Awesome template based on [materializecss](http://materializecss.com/)
@@ -40,9 +40,9 @@ Create a new env for the project and switch to it
 
 #!shell
 
-$> mkvirtualenv django_questionnaire
+> mkvirtualenv django_questionnaire
 
-$> workon django_questionnaire
+> workon django_questionnaire
 
 
 Clone the repo with `git clone https://github.com/hamdigdoura/django-survey-formset.git`
@@ -56,8 +56,8 @@ Finally, Run the server `python manage.py runserver`
 
 ## Credits
 For nested inline, i got from this [project](https://github.com/nyergler/nested-formset).
-Thank to [Nathan Yergler](https://github.com/nyergler)
+Thanks to [Nathan Yergler](https://github.com/nyergler)
 
 ## Contact Me
-If you have any questions, comments or suggestion about `django questionnaire inline formset` ?
+If you have any questions, comments or suggestion about `django questionnaire formset` ?
 Hit me up at [Hamdi Gdoura](hamdigdouraisi@gmail.com)
